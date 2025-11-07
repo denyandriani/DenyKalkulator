@@ -6,7 +6,7 @@ android {
     compileSdk 31
 
     defaultConfig {
-        applicationId "com.dhendra.kalkulatorappsc"
+        applicationId "com.informatika.kalkulatordeny"
         minSdk 21
         targetSdk 31
         versionCode 1
@@ -21,7 +21,13 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
-    compileOptions {
+
+    applicationVariants.all { variant ->
+        variant.outputs.all {
+            outputFileName = "kalkulatordeny.apk"
+        }
+    }
+            compileOptions {
         sourceCompatibility JavaVersion.VERSION_11
         targetCompatibility JavaVersion.VERSION_11
     }

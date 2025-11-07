@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.informatika.kalkulatorfamella">
+    package="com.informatika.kalkulatordeny">
 
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="Kalkulator Famella"
+        android:label="Kalkulatordeny"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.KalkulatorAppsC">
+        android:theme="@style/Theme.kalkulatordeny">
         <activity
-            android:name="com.informatika.kalkulatorfamella.MainActivity"
+            android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
